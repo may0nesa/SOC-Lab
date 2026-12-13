@@ -1,0 +1,7 @@
+<group name="syscheck,privilege_monitoring,">
+  <rule id="100100" level="12">
+    <if_sid>550</if_sid>
+    <field name="file" type="pcre2">^/etc/sudoers$</field>
+    <description>Critical modification of sudoers privilege configuration</description>
+  </rule>
+</group>

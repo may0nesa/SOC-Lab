@@ -1,0 +1,26 @@
+# Credentials and private material
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*password*
+*credential*
+wazuh-install-files.tar*
+**/client.keys
+**/authd.pass
+**/id_ed25519*
+**/soc_lab_ed25519*
+# VM images and private exports
+*.vdi
+*.vmdk
+*.vbox*
+*.iso
+*.pcap
+*.pcapng
+*.log
+*.dat
+*.bak
+private/
