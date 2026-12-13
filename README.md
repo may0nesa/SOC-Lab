@@ -28,10 +28,16 @@ See [network architecture](architecture/README.md) and [configuration notes](con
 - [Evidence index](evidence/README.md)
 
 ## Scope and limitations
-All simulations were authorized and conducted against a private lab endpoint. The IDS observes traffic visible to that endpoint, not an entire enterprise network. Correlation is manual; no real compromise or privilege escalation was demonstrated. Windows endpoint monitoring and Sysmon are deferred. Raw screenshots are not included yet. CASE-003 recovery remains unconfirmed. This is an educational environment, not a production-ready SOC.
+All simulations were authorized and conducted against a private lab endpoint. The IDS observes traffic visible to that endpoint, not an entire enterprise network. Correlation is manual; no real compromise or privilege escalation was demonstrated. Windows endpoint monitoring and Sysmon are deferred. Selected original screenshots are included in the evidence directory. CASE-003 recovery remains unconfirmed. This is an educational environment, not a production-ready SOC.
 
 ## References
 - https://documentation.wazuh.com/
 - https://docs.suricata.io/
 - https://cisofy.com/lynis/
 - https://attack.mitre.org/
+
+## Lab evidence
+
+![Filtered cross-source threat hunt](evidence/CASE-005/01-threat-hunting-correlation.webp)
+
+*Eleven visible alerts across Suricata, SSH and PAM from separate authorized simulations.*
